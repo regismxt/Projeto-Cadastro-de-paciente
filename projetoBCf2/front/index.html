@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro de Paciente</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/web3@1.10.0/dist/web3.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Cadastro de Paciente</h1>
+    <form id="pacienteForm" onsubmit="cadastrarPaciente(event)">
+      <label for="name">Nome</label>
+      <input type="text" id="name" required>
+
+      <label for="age">Idade</label>
+      <input type="number" id="age" min="12" required>
+
+      <label for="cpf">CPF</label>
+      <input type="number" id="cpf" maxlength="11" required placeholder="000.111.222.33">
+
+      <label for="homeAddress">Endereço</label>
+      <input type="text" id="homeAddress" required>
+
+      <label for="cep">CEP</label>
+      <input type="number" id="cep" maxlength="8" required placeholder="00111-222">
+
+      <label for="complemento">Complemento</label>
+      <input type="number" id="complemento" maxlength="10" placeholder="111">
+
+      <button type="submit">Cadastrar</button>
+    </form>
+    <p id="mensagem"></p>
+  </div>
+  <script src="main.js"></script>
+</body>
+</html>
